@@ -1,0 +1,267 @@
+{
+  "best_model": "StackingClassifier",
+  "metrics": {
+    "LogisticRegression": {
+      "model": null,
+      "accuracy": 0.9546227056424201,
+      "precision": 0.9819545348019686,
+      "recall": 0.95662100456621,
+      "f1": 0.9691222389267953,
+      "auc": 0.9767337328767123,
+      "confusion_matrix": null
+    },
+    "RandomForest": {
+      "model": null,
+      "accuracy": 0.9909925220938137,
+      "precision": 0.989812089653611,
+      "recall": 0.9981735159817352,
+      "f1": 0.9939752188245993,
+      "auc": 0.9973422471582629,
+      "confusion_matrix": null
+    },
+    "SVM_RBF": {
+      "model": null,
+      "accuracy": 0.9680489462950373,
+      "precision": 0.9811753902662994,
+      "recall": 0.9757990867579909,
+      "f1": 0.9784798534798534,
+      "auc": 0.9839135213251725,
+      "confusion_matrix": null
+    },
+    "HistGradientBoosting": {
+      "model": null,
+      "accuracy": 0.9920122365737594,
+      "precision": 0.9904912836767037,
+      "recall": 0.9988584474885844,
+      "f1": 0.9946572695237013,
+      "auc": 0.997661714879044,
+      "confusion_matrix": null
+    },
+    "VotingClassifier": {
+      "model": null,
+      "accuracy": 0.9908225696804894,
+      "precision": 0.989145183175034,
+      "recall": 0.9986301369863013,
+      "f1": 0.9938650306748466,
+      "auc": 0.9952707543961916,
+      "confusion_matrix": null
+    },
+    "StackingClassifier": {
+      "model": null,
+      "accuracy": 0.9923521414004078,
+      "precision": 0.9916080743932865,
+      "recall": 0.9981735159817352,
+      "f1": 0.9948799635908523,
+      "auc": 0.9981313149713398,
+      "confusion_matrix": null
+    },
+    "HybridConsensus": {
+      "model": null,
+      "accuracy": 0.9172331747110809,
+      "precision": 0.9007617871113857,
+      "recall": 0.9988584474885844,
+      "f1": 0.9472772545198658,
+      "auc": 0.8391898620421646,
+      "confusion_matrix": null
+    }
+  },
+  "confusion_matrices": {
+    "LogisticRegression": [
+      [
+        1427,
+        77
+      ],
+      [
+        190,
+        4190
+      ]
+    ],
+    "RandomForest": [
+      [
+        1459,
+        45
+      ],
+      [
+        8,
+        4372
+      ]
+    ],
+    "SVM_RBF": [
+      [
+        1422,
+        82
+      ],
+      [
+        106,
+        4274
+      ]
+    ],
+    "HistGradientBoosting": [
+      [
+        1462,
+        42
+      ],
+      [
+        5,
+        4375
+      ]
+    ],
+    "VotingClassifier": [
+      [
+        1456,
+        48
+      ],
+      [
+        6,
+        4374
+      ]
+    ],
+    "StackingClassifier": [
+      [
+        1467,
+        37
+      ],
+      [
+        8,
+        4372
+      ]
+    ],
+    "HybridConsensus": [
+      [
+        1022,
+        482
+      ],
+      [
+        5,
+        4375
+      ]
+    ]
+  },
+  "feature_names": [
+    "e_magic",
+    "e_cblp",
+    "e_cp",
+    "e_crlc",
+    "e_cparhdr",
+    "e_minalloc",
+    "e_maxalloc",
+    "e_ss",
+    "e_sp",
+    "e_csum",
+    "e_ip",
+    "e_cs",
+    "e_lfarlc",
+    "e_ovno",
+    "e_oemid",
+    "e_oeminfo",
+    "e_lfanew",
+    "Machine",
+    "NumberOfSections",
+    "TimeDateStamp",
+    "PointerToSymbolTable",
+    "NumberOfSymbols",
+    "SizeOfOptionalHeader",
+    "Characteristics",
+    "Magic",
+    "MajorLinkerVersion",
+    "MinorLinkerVersion",
+    "SizeOfCode",
+    "SizeOfInitializedData",
+    "SizeOfUninitializedData",
+    "AddressOfEntryPoint",
+    "BaseOfCode",
+    "ImageBase",
+    "SectionAlignment",
+    "FileAlignment",
+    "MajorOperatingSystemVersion",
+    "MinorOperatingSystemVersion",
+    "MajorImageVersion",
+    "MinorImageVersion",
+    "MajorSubsystemVersion",
+    "MinorSubsystemVersion",
+    "SizeOfHeaders",
+    "CheckSum",
+    "SizeOfImage",
+    "Subsystem",
+    "DllCharacteristics",
+    "SizeOfStackReserve",
+    "SizeOfStackCommit",
+    "SizeOfHeapReserve",
+    "SizeOfHeapCommit",
+    "LoaderFlags",
+    "NumberOfRvaAndSizes",
+    "SuspiciousImportFunctions",
+    "SuspiciousNameSection",
+    "SectionsLength",
+    "SectionMinEntropy",
+    "SectionMaxEntropy",
+    "SectionMinRawsize",
+    "SectionMaxRawsize",
+    "SectionMinVirtualsize",
+    "SectionMaxVirtualsize",
+    "SectionMaxPhysical",
+    "SectionMinPhysical",
+    "SectionMaxVirtual",
+    "SectionMinVirtual",
+    "SectionMaxPointerData",
+    "SectionMinPointerData",
+    "SectionMaxChar",
+    "SectionMainChar",
+    "DirectoryEntryImport",
+    "DirectoryEntryImportSize",
+    "DirectoryEntryExport",
+    "ImageDirectoryEntryExport",
+    "ImageDirectoryEntryImport",
+    "ImageDirectoryEntryResource",
+    "ImageDirectoryEntryException",
+    "ImageDirectoryEntrySecurity",
+    "Entropy_Range",
+    "Rawsize_Ratio",
+    "Virtualsize_Ratio",
+    "Physical_Virtual_Ratio",
+    "SuspiciousImport_Bool",
+    "SuspiciousName_Bool",
+    "IsoForest_Anom",
+    "KMeans_Anom",
+    "OCSVM_Anom",
+    "Anomaly_Consensus"
+  ],
+  "feature_importances": [
+    {
+      "feature": "MajorSubsystemVersion",
+      "importance": 0.08449813772792558
+    },
+    {
+      "feature": "MajorLinkerVersion",
+      "importance": 0.07283919263424014
+    },
+    {
+      "feature": "MajorOperatingSystemVersion",
+      "importance": 0.06694393852129797
+    },
+    {
+      "feature": "TimeDateStamp",
+      "importance": 0.06529072214204824
+    },
+    {
+      "feature": "ImageBase",
+      "importance": 0.06325500120187416
+    }
+  ],
+  "mcnemar": {
+    "models": [
+      "StackingClassifier",
+      "HistGradientBoosting"
+    ],
+    "statistic": 0.125,
+    "p_value": 0.7236736098317629
+  },
+  "latency": {
+    "median_seconds": 0.057749271392822266,
+    "p95_seconds": 0.12565528154373168
+  },
+  "adversarial": {
+    "normal_recall": 0.9981735159817352,
+    "adv_recall": 0.9929223744292237
+  }
+}
